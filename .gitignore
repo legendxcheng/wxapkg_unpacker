@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+unpacked/
+*_decrypt
+*.wxapkg
